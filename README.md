@@ -1,32 +1,53 @@
-# Retro Pac-Man Clone
+# Neon Labyrinth
 
-A faithful recreation of the classic arcade game built from scratch. Navigate the maze, gobble up dots and power pellets, and avoid the colorful ghosts—each with their own unique chasing behaviors!
+A neon arcade maze game built with React, TypeScript, and Canvas. Collect data shards and overdrive cores, evade four Sentinel Drones, and progress through three rotating sector layouts.
 
-## ✨ Features
+## Features
 
-* **Classic Arcade Gameplay:** Eat all the dots to clear the level while dodging four distinct ghosts (Blinky, Pinky, Inky, and Clyde).
-* **Power Pellets & Scared Ghosts:** Consume power pellets to turn the ghosts blue and vulnerable for a limited time.
-* **Score & High Score Tracking:** Keep track of your current score, lives remaining, and saved high score.
-* **Custom Ghost AI:** Basic pathfinding and scatter/chase state behaviors for authentic arcade challenge.
-* **Retro Aesthetics:** Pixel-art graphics and sound effects inspired by the original 1980s cabinet.
+- Three maze layouts with progressively challenging Sentinel AI
+- Relics, overdrive, scoring, lives, and persistent high scores
+- Keyboard, touch, and swipe controls
+- Pause, audio, CRT effect, and touch-control settings
+- Responsive web interface and Android support through Capacitor
 
-## 🕹️ Controls
+## Getting started
 
-| Key | Action |
-| :--- | :--- |
-| **Arrow Keys / W, A, S, D** | Move Pac-Man (Up, Left, Down, Right) |
-| **P** | Pause Game |
-| **Esc / Q** | Quit to Menu |
+Requires Node.js and npm.
 
-## 🚀 Getting Started
+```bash
+npm install
+npm run dev
+```
 
-### Prerequisites
+## Controls
 
-Make sure you have the required environment set up depending on your implementation language (e.g., Python & Pygame, Node.js, or a modern web browser). 
+- **Arrow keys / W, A, S, D:** Move
+- **Enter / Space:** Start, confirm, or skip the ready screen
+- **P / Escape:** Pause or resume
+- **M:** Toggle audio
+- **C:** Toggle the CRT effect
+- **R:** Restart
+- **Q:** Return to the title screen
 
-### Installation
+On touch devices, use the on-screen controls or swipe on the playfield.
 
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/AnsB256/Pac_Man-clone.git
-   cd pacman-clone
+## Checks
+
+```bash
+npm test
+npm run build
+```
+
+## Android
+
+Build and synchronize the web app with the Android project:
+
+```bash
+npm run android:sync
+```
+
+Open the native project with:
+
+```bash
+npm run android:open
+```

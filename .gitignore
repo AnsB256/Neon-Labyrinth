@@ -1,0 +1,21 @@
+# Dependencies & Web Build
+node_modules/
+dist/
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Android local / generated / signing secrets (never commit)
+android/local.properties
+android/.gradle/
+android/build/
+android/app/build/
+android/app/src/main/assets/public/
+*.keystore
+*.jks
+*.p12
+*.pem
+key.properties
