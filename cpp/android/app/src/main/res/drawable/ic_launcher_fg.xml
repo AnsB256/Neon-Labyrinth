@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Minimalist sumi-ink enso ring -->
+    <path
+        android:strokeColor="#2E2A25"
+        android:strokeWidth="6"
+        android:strokeLineCap="round"
+        android:pathData="M74,38 A26,26 0 1,0 78,56" />
+    <!-- Kintsugi gold inner lantern core -->
+    <path
+        android:fillColor="#C4983E"
+        android:pathData="M54,45 A9,9 0 1,1 53.99,45 Z" />
+    <!-- Subtle vermilion hanko accent -->
+    <path
+        android:fillColor="#A63E30"
+        android:pathData="M71,69 h8 v8 h-8 z" />
+</vector>

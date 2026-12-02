@@ -7,6 +7,7 @@ dist/
 Thumbs.db
 .vscode/
 .idea/
+wabi_sabi_prefs.cfg
 
 # Android local / generated / signing secrets (never commit)
 android/local.properties
